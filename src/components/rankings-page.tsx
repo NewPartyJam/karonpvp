@@ -67,6 +67,8 @@ export function RankingsPage({ category }: { category: Category }) {
         <p>
           FFAは総侵略数及びFFAティアの上位10名を表示します。FFAは戦争時においての雑魚殲滅力、多数対多数、一対多数などの総合的な戦争経験能力を指します。FFAティアは1〜10の数値で指定します（1 = LT5、9 = LT1、10 = HT1）。
         </p>
+        <p>
+          SwordはCPS・AIM・ステップ・ジャンプリセット・Wタップ、Npotはネザライト装備・pot・剣・トーテム・金リンゴを用意した状態での総合的な強さ、potはPotの使い方・インベントリ整理全般、ticketは運営とのレスバトル、いわゆるticketpvpの実力を判断材料にティアを認定しています。
         <ul className="hg-points">
           {Object.entries(TIER_POINTS).map(([tier, pts]) => (
             <li key={tier} className={`hg-tierchip t${tierLevel(tier as never)}`}>
@@ -640,7 +642,7 @@ function SiteFooter() {
         <a href="#rankings">ランキングAPI（準備中）</a>
       </nav>
       <p className="hg-unofficial">
-        非公式のMinecraftファンサイトです。Mojang および Microsoft による承認・提携はありません。
+        非公式のかろEarthコミュニティサイトです。KaronNetWork および かろEarth運営チーム による承認・提携はありません。
       </p>
     </footer>
   )
