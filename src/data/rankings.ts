@@ -17,7 +17,7 @@ export const SITE = {
   discordUrl: 'https://discord.gg/karoasu-bu-an-ding-1142835701977731102',
 } as const
 
-export type ModeId = 'sword' | 'mace' | 'netherite' | 'pot' | 'crystal' | 'spear'
+export type ModeId = 'sword' | 'mace' | 'netherite' | 'pot' | 'crystal' | 'ticket'
 
 export type Mode = { id: ModeId; name: string; jp: string }
 
@@ -27,7 +27,7 @@ export const MODES: Mode[] = [
   { id: 'netherite', name: 'Neth Pot', jp: 'ネザライト' },
   { id: 'pot', name: 'Pot', jp: 'ポーション' },
   { id: 'crystal', name: 'Crystal', jp: 'クリスタル' },
-  { id: 'spear', name: 'Spear', jp: 'スピア' },
+  { id: 'ticket', name: 'Ticket', jp: 'チケット' },
 ]
 
 export type Category = 'overall' | 'ffa' | ModeId
@@ -125,9 +125,9 @@ const PLAYER_INPUTS: PlayerInput[] = [
       netherite: t('HT2'),
       pot: t('LT2'),
       crystal: t('HT3'),
-      spear: t('LT3'),
+      ticket: t('HT1'),
     },
-    ffa: { kills: 1091, level: 9 }, // LT1
+    ffa: { kills: 1116, level: 9 }, // LT1
   },
   {
     name: 'eagz2035',
@@ -138,6 +138,7 @@ const PLAYER_INPUTS: PlayerInput[] = [
       netherite: t('LT1'),
       pot: t('LT1'),
       crystal: t('HT1'),
+      ticket: t('LT1'),
     },
     ffa: { kills: 954, level: 10 }, // HT1
   },
@@ -162,11 +163,12 @@ const PLAYER_INPUTS: PlayerInput[] = [
       sword: t('HT4'),
       netherite: t('LT3'),
       pot: t('HT4'),
+      ticket: t('HT4'),
     },
     ffa: { kills: 458, level: 6 }, // HT3
   },
   {
-    name: 'yvvulo', // ※ティア表では「Namq4」と書かれていた人
+    name: 'yvvulo',
     region: 'JP',
     overall: 'HT1',
     tiers: {
@@ -187,7 +189,6 @@ const PLAYER_INPUTS: PlayerInput[] = [
       netherite: t('HT3'),
       pot: t('LT3'),
       crystal: t('HT2'),
-      spear: t('LT2'),
     },
     ffa: { kills: 587, level: 7 }, // LT2
   },
@@ -200,6 +201,7 @@ const PLAYER_INPUTS: PlayerInput[] = [
       netherite: t('LT2'),
       pot: t('HT3'),
       crystal: t('HT3'),
+　　　　ticket: t('HT4'),
     },
     ffa: { kills: 101, level: 7 }, // LT2
   },
@@ -211,7 +213,6 @@ const PLAYER_INPUTS: PlayerInput[] = [
       sword: t('LT4'),
       netherite: t('HT4'),
       pot: t('HT4'),
-      spear: t('LT3'),
     },
     ffa: { kills: 98, level: 4 }, // HT4
   },
@@ -223,7 +224,7 @@ const PLAYER_INPUTS: PlayerInput[] = [
       sword: t('LT3'),
       netherite: t('HT4'),
       pot: t('LT4'),
-      spear: t('LT4'),
+      ticket: t('HT5'),
     },
     ffa: { kills: 77, level: 4 }, // HT4
   },
@@ -236,6 +237,7 @@ const PLAYER_INPUTS: PlayerInput[] = [
       netherite: t('LT3'),
       pot: t('HT3'),
       crystal: t('LT1'),
+      ticket: t('LT4'),
     },
     ffa: { kills: 191, level: 7 }, // LT2
   },
@@ -248,6 +250,7 @@ const PLAYER_INPUTS: PlayerInput[] = [
       netherite: t('HT4'),
       pot: t('LT4'),
       crystal: t('LT3'),
+      ticket: t('LT4'),
     },
     ffa: { kills: 209, level: 5 }, // LT3
   },
@@ -261,7 +264,6 @@ const PLAYER_INPUTS: PlayerInput[] = [
       netherite: t('HT3'),
       pot: t('HT2'),
       crystal: t('LT2'),
-      spear: t('LT3'),
     },
     ffa: { kills: 372, level: 6 }, // HT3
   },
@@ -274,6 +276,7 @@ const PLAYER_INPUTS: PlayerInput[] = [
       netherite: t('HT5'),
       pot: t('LT4'),
       crystal: t('LT4'),
+      ticket: t('HT1'),
     },
     ffa: { kills: 341, level: 5 }, // LT3
   },
@@ -293,11 +296,11 @@ const PLAYER_INPUTS: PlayerInput[] = [
     region: 'JP',
     overall: 'LT5',
     tiers: {
-      sword: t('HT5'),
+      sword: t('LT5'),
       mace: t('LT5'),
       netherite: t('LT5'),
       pot: t('LT5'),
-      spear: t('LT5'),
+      ticket: t('LT5'),
     },
     ffa: { kills: 6, level: 1 }, // LT5
   },
@@ -346,6 +349,55 @@ const PLAYER_INPUTS: PlayerInput[] = [
       pot: t('LT3'),
     },
     ffa: { kills: 0, level: 5 }, // LT3
+  },
+    {
+    name: 'LemonHurdle9087',
+    region: 'JP',
+    overall: 'LT3',
+    tiers: {
+      sword: t('LT3'),
+      mace: t('HT1'),
+      netherite: t('LT3'),
+      pot: t('HT4'),
+      ticket: t('HT5'),
+    },
+    ffa: { kills: 0, level: 1 }, // LT5
+  },
+    {
+    name: 'Lvnar1s',
+    region: 'JP',
+    overall: 'LT2',
+    tiers: {
+      sword: t('LT2'),
+      netherite: t('LT2'),
+      pot: t('LT1'),
+    },
+    ffa: { kills: 110, level: 1 }, // LT5
+  },
+    {
+    name: 'Gobaan510',
+    region: 'JP',
+    overall: 'LT4',
+    tiers: {
+      sword: t('HT5'),
+      mace: t('HT5'),
+      netherite: t('LT4'),
+      pot: t('LT5'),
+      ticket: t('LT2'),
+    },
+    ffa: { kills: 0, level: 1 }, // LT5
+  },
+    {
+    name: 'Nina36x',
+    region: 'JP',
+    overall: 'LT5',
+    tiers: {
+      sword: t('LT5'),
+      netherite: t('LT5'),
+      pot: t('LT5'),
+      ticket: t('HT1'),
+    },
+    ffa: { kills: 0, level: 1 }, // LT5
   },
 ]
 
